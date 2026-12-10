@@ -1,0 +1,41 @@
+body {
+	position: relative;
+	min-height: 100%;
+	--min-font-size: 63; --max-font-size: 96; font-size: var(--interpolate);
+	line-height: normal;
+	background-color: #000;
+	border: 1px solid #fff;
+	overflow: auto;
+}
+
+.graphic1 {
+	position: absolute; top: 598px; left: 556px; 
+	rotate: -180deg;
+	transform-origin: 50% 50%;
+	filter: blur(15.9px);
+	width: calc(100% - 556px); height: 134px;
+	max-width: 682px;
+}
+
+.title-misunderstood {
+	position: absolute; top: 518px; left: 555px; right: -1px; 
+	color: #37393d;
+	font-family: 'Special Elite';
+	font-weight: 400;
+	letter-spacing: 0.95px;
+}
+
+.graphic2 {
+	position: absolute; top: 60px; right: -1px; 
+	width: calc(100% - 0px); height: 772px;
+	max-width: 1014px;
+}
+
+.title-anne-b-harris {
+	position: absolute; top: 13px; left: 35px; right: 801px; 
+	color: #fff;
+	font-family: 'Caramel';
+	font-weight: 200;
+	text-transform: capitalize;
+	letter-spacing: 1.9px;
+}
